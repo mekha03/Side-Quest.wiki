@@ -14,6 +14,6 @@
 
 
 ### Final Version
-<img width="200" height="200" alt="8" src="https://github.com/user-attachments/assets/8c0dd2ef-197c-4a08-a277-86f1bbf962af" />
+<img width="200" height="200" alt="SIDE (4)" src="https://github.com/user-attachments/assets/b39f3dbb-5dd9-4fee-bd31-e7ecb0773135" />
 <img width="200" height="200" alt="9" src="https://github.com/user-attachments/assets/81c59c3a-0288-4500-bbbd-c59abdbd0dfb" />
 <img width="200" height="200" alt="10" src="https://github.com/user-attachments/assets/5ffcd880-c4bc-412a-9410-c1e4862b875a" />
